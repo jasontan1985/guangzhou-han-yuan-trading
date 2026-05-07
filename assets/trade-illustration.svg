@@ -1,0 +1,32 @@
+<svg width="920" height="760" viewBox="0 0 920 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="920" height="760" rx="48" fill="#FFF9F0"/>
+  <circle cx="727" cy="171" r="108" fill="#DFF4F0"/>
+  <circle cx="194" cy="131" r="74" fill="#FDE7C2"/>
+  <rect x="90" y="413" width="736" height="188" rx="28" fill="#E8F7F5"/>
+  <rect x="124" y="444" width="304" height="126" rx="18" fill="white"/>
+  <rect x="448" y="444" width="344" height="126" rx="18" fill="#FFF4DF"/>
+  <rect x="213" y="290" width="495" height="102" rx="20" fill="#134E4A"/>
+  <rect x="266" y="242" width="115" height="48" rx="12" fill="#F59E0B"/>
+  <rect x="386" y="242" width="115" height="48" rx="12" fill="#0F766E"/>
+  <rect x="506" y="242" width="115" height="48" rx="12" fill="#F59E0B"/>
+  <path d="M149 396L232 340H322L401 396H149Z" fill="#0F766E"/>
+  <path d="M500 396L583 340H673L752 396H500Z" fill="#0F766E"/>
+  <path d="M175 396V323C175 314.716 181.716 308 190 308H360C368.284 308 375 314.716 375 323V396H175Z" fill="#115E59"/>
+  <path d="M526 396V323C526 314.716 532.716 308 541 308H711C719.284 308 726 314.716 726 323V396H526Z" fill="#115E59"/>
+  <circle cx="248" cy="596" r="36" fill="#134E4A"/>
+  <circle cx="660" cy="596" r="36" fill="#134E4A"/>
+  <circle cx="248" cy="596" r="17" fill="#E8F7F5"/>
+  <circle cx="660" cy="596" r="17" fill="#E8F7F5"/>
+  <path d="M610 170C610 138.52 635.52 113 667 113H745C776.48 113 802 138.52 802 170V220C802 251.48 776.48 277 745 277H667C635.52 277 610 251.48 610 220V170Z" fill="white"/>
+  <path d="M644 160H768V188H644V160Z" fill="#DFF4F0"/>
+  <path d="M644 201H736V219H644V201Z" fill="#FFE7BF"/>
+  <path d="M644 232H700V250H644V232Z" fill="#DFF4F0"/>
+  <path d="M131 122C131 89.9675 156.968 64 189 64H280C312.033 64 338 89.9675 338 122V205C338 237.033 312.033 263 280 263H189C156.968 263 131 237.033 131 205V122Z" fill="white"/>
+  <path d="M165 112H304V140H165V112Z" fill="#DFF4F0"/>
+  <path d="M165 153H251V171H165V153Z" fill="#FFE7BF"/>
+  <path d="M165 184H289V202H165V184Z" fill="#DFF4F0"/>
+  <text x="153" y="520" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700">Retail-ready supply flow</text>
+  <text x="153" y="556" fill="#64748B" font-family="Arial, sans-serif" font-size="20">Flexible sourcing, wholesale coordination, and business support</text>
+  <text x="479" y="520" fill="#0F172A" font-family="Arial, sans-serif" font-size="26" font-weight="700">Guangzhou-based trading partner</text>
+  <text x="479" y="556" fill="#64748B" font-family="Arial, sans-serif" font-size="20">Built for dependable communication and steady execution</text>
+</svg>
