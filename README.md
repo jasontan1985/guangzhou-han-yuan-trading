@@ -8,4 +8,4 @@ Open `index.html` directly in a browser, or serve the folder with any static fil
 
 ## Deployment
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` deploys this site to GitHub Pages whenever changes are pushed to `main`.
+This repository is intended to be served directly by GitHub Pages from the `main` branch root.
